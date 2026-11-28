@@ -1,0 +1,21 @@
+name: Вопрос
+description: Форма для того, чтобы задать вопрос по поводу содержимого репозитория
+title: "[Вопрос] "
+labels: "Вопрос"
+body:
+  - type: dropdown
+    attributes:
+      label: С чем именно связан вопрос?
+      multiple: true
+      options:
+        - Функционал
+        - Безопасность
+        - Прочее
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Распишите вопрос
+      placeholder: Ваш вопрос
+    validations:
+      required: true

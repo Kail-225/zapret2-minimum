@@ -1,0 +1,36 @@
+name: Предложение
+description: Форма для предложений по функционалу
+title: "[Предложение] "
+labels: "Предложение"
+body:
+  - type: dropdown
+    attributes:
+      label: Вы смотрели другие предложения во избежании дублирования?
+      multiple: false
+      options:
+        - Да
+        - Нет
+    validations:
+        required: true
+  - type: dropdown
+    attributes:
+      label: Ваше предложение направлено на пользу для всех?
+      options:
+        - Да
+        - Нет
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Вы уверены, что ваше предложение полезное?
+      options:
+        - Да
+        - Нет
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Опишите ваше предложение
+      placeholder: Ваше предложение
+    validations:
+      required: true

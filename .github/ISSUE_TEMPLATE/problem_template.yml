@@ -1,0 +1,39 @@
+name: Проблема
+description: Шаблон для уведомления о возникших проблемах
+title: "[Проблема] "
+labels: "Проблема"
+body:
+  - type: checkboxes
+    attributes:
+      label: Проставьте галочки в пунктах ниже
+      options:
+        - label: Я искал решение в [Issues](https://github.com/Kail-225/zapret2-minimum/issues) и [README]()
+          required: true
+        - label: Я скачал zapret2-minimum из [релизов](https://github.com/Kail-225/zapret2-minimum/releases) официального репозитория
+          required: true
+        - label: Я ознакомился с [правилами создания issue]()
+          required: true
+  - type: textarea
+    attributes:
+      label: Опишите проблему
+      placeholder: Укажите детали для более подробного рассмотрения
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Укажите провайдера и регион
+      placeholder: Ваш провайдер и регион
+    validations:
+      required: false
+  - type: input
+    attributes:
+      label: Укажите версию на которой возникла проблема
+      placeholder: Версия zapret2
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Дополнительные детали
+      placeholder: Укажите детали для более подробного рассмотрения
+    validations:
+      required: false
